@@ -39,3 +39,7 @@ This compiles `main.swift`, ad-hoc signs the app, installs it to `/Applications/
 | Disk | IOKit `IOBlockStorageDriver` statistics, volume capacity of `/` |
 | Network | `getifaddrs` byte counters of Wi-Fi/Ethernet/cellular interfaces (VPN tunnels skipped to avoid double counting) |
 | Processes | `ps`, only while the panel is open |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
