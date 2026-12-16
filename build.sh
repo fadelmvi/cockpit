@@ -1,5 +1,5 @@
 #!/bin/sh
-# Build Cockpit.app, pasang ke /Applications, lalu jalankan ulang.
+# Build Cockpit.app, install it to /Applications and relaunch it.
 set -e
 cd "$(dirname "$0")"
 APP=build/Cockpit.app
